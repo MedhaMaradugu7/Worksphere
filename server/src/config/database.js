@@ -3,7 +3,10 @@ const env = require("./env");
 
 const connectDatabase = async () => {
   try {
-    await mongoose.connect(env.MONGODB_URI);
+    await mongoose.connect(env.MONGODB_URI, {
+      serverSelectionTimeoutMS: 10000,
+      maxPoolSize: 10,
+    });
 
     console.log("MongoDB connected successfully");
   } catch (error) {
