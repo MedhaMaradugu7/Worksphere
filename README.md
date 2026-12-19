@@ -384,9 +384,7 @@ Organization member directory with search, role filtering, role badges (`admin`,
    - *Independently verified:* Re-ran the full automated test suite (`51` passing) and confirmed deprecated `User.role` had no effect on project permissions.
    - *Outcome:* Verified end-to-end Manager RBAC enforcement and cleared confusion caused by stale post-invite client state.
 
-*(Code0 also initiated Phase 3 workforce features and partial Phase 4–5 scaffolds such as `LeaveRequest.js`, `AccountToken.js`, and early `MyTasksPage.jsx` before exhausting its allowance.)*
 
----
 
 
 
