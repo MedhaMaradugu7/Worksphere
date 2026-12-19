@@ -388,15 +388,7 @@ Organization member directory with search, role filtering, role badges (`admin`,
 
 ---
 
-## 14. Disclosure of Google Antigravity Usage
 
-After Code0 reached its usage limit, **Google Antigravity** was used to stabilize the codebase, complete remaining Phases 4–7 features, resolve production integration issues, and harden authentication. Every Antigravity contribution and verification run is transparently logged in [docs/antigravity-usage.md](docs/antigravity-usage.md):
-
-- **Stabilization & Bug Fixes:** Fixed Node `v20.19.5` / `MongoMemoryServer` test timeouts, Express 5 read-only `req.query` validation (`req.validatedQuery`), error handler allowlisted error codes, organization-scoped query caching, and MongoDB Atlas legacy Phase 1 (`organization: null`) Kanban task retrieval & query optimization.
-- **Completion of Phases 4–7:** Completed Phase 4 task editing/deletion/dependency cleanup, Phase 5 leave & coordination HTTP layers/UIs, employee date-aware availability & leave privacy visibility, Phase 6 notifications/role-scoped analytics/append-only audit logs, and Phase 7 responsive navy/teal SaaS UI redesign (including Landing Page sign-out).
-- **Production Email & Auth Hardening:** Replaced SMTP-only assumptions with Brevo's HTTPS transactional email API for Render compatibility, added advanced email DNS/MX/disposable validation, integrated HIBP k-anonymity compromised password detection, and implemented Google OAuth 2.0/OIDC (PKCE + state + nonce + explicit account linking).
-
----
 
 ## 15. Additional Documentation
 
@@ -405,4 +397,3 @@ After Code0 reached its usage limit, **Google Antigravity** was used to stabiliz
 - [Phase 2 Architecture (Multi-Tenancy & Sessions)](docs/phase2-architecture.md)
 - [Phase 3 Architecture (Workforce & Reporting)](docs/phase3-architecture.md)
 - [Code0 Historical Usage Log](docs/code0-usage.md)
-- [Antigravity Continuation & Verification Log](docs/antigravity-usage.md)
